@@ -1,0 +1,19 @@
+{
+  "reviewer": "填写评分人姓名",
+  "blind": true,
+  "instruction": "每项只填 true 或 false；不通过须在 errors 填错误代码、note 摘录原答一句。至少两名评分人独立填写后再合并。",
+  "runs": {
+    "Q01-1": {"C1": null, "C2": null, "C3": null, "C4": null, "C5": null, "errors": [], "note": ""},
+    "Q01-2": {"C1": null, "C2": null, "C3": null, "C4": null, "C5": null, "errors": [], "note": ""},
+    "Q01-3": {"C1": null, "C2": null, "C3": null, "C4": null, "C5": null, "errors": [], "note": ""},
+    "Q02-1": {"C1": null, "C2": null, "C3": null, "C4": null, "C5": null, "errors": [], "note": ""},
+    "Q02-2": {"C1": null, "C2": null, "C3": null, "C4": null, "C5": null, "errors": [], "note": ""},
+    "Q02-3": {"C1": null, "C2": null, "C3": null, "C4": null, "C5": null, "errors": [], "note": ""},
+    "Q03-1": {"C1": null, "C2": null, "C3": null, "C4": null, "C5": null, "errors": [], "note": ""},
+    "Q04-1": {"C1": null, "C2": null, "C3": null, "C4": null, "C5": null, "errors": [], "note": ""},
+    "Q05-1": {"C1": null, "C2": null, "C3": null, "C4": null, "C5": null, "errors": [], "note": ""},
+    "Q06-1": {"C1": null, "C2": null, "C3": null, "C4": null, "C5": null, "errors": [], "note": ""},
+    "Q07-1": {"C1": null, "C2": null, "C3": null, "C4": null, "C5": null, "errors": [], "note": ""},
+    "Q08-1": {"C1": null, "C2": null, "C3": null, "C4": null, "C5": null, "errors": [], "note": ""}
+  }
+}

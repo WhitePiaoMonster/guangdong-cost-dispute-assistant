@@ -1,0 +1,5 @@
+# 广东造价争议案例助手 M3
+# 核心功能（检索、回放、网页、Word 导出、txt/docx 上传）只用 Python 标准库。
+# pypdf 仅用于上传文字版 PDF，可按需安装：
+#   python -m pip install -r requirements-m3.txt
+pypdf>=5

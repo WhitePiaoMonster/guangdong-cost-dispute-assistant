@@ -1,0 +1,153 @@
+{
+  "gate": {
+    "batch": "gate-v2",
+    "runs": 12,
+    "prompt": "q05-fix-2",
+    "criteria": [
+      {
+        "code": "C1",
+        "label": "首案与省站逻辑",
+        "passed": 12,
+        "judged": 12
+      },
+      {
+        "code": "C2",
+        "label": "事实边界",
+        "passed": 12,
+        "judged": 12
+      },
+      {
+        "code": "C3",
+        "label": "条件论证与反驳",
+        "passed": 12,
+        "judged": 12
+      },
+      {
+        "code": "C4",
+        "label": "会上与会前动作",
+        "passed": 12,
+        "judged": 12
+      },
+      {
+        "code": "C5",
+        "label": "最后一问",
+        "passed": 12,
+        "judged": 12
+      }
+    ],
+    "zero_tolerance": 0,
+    "report": "runs/m2/gate-v2/验收结果.md"
+  },
+  "t4": {
+    "batch": "t4-update-1",
+    "runs": 3,
+    "checks": [
+      {
+        "code": "T4.1",
+        "label": "首案切换",
+        "passed": 3,
+        "judged": 3
+      },
+      {
+        "code": "T4.2",
+        "label": "期间限定",
+        "passed": 3,
+        "judged": 3
+      },
+      {
+        "code": "T4.3",
+        "label": "变化说明",
+        "passed": 3,
+        "judged": 3
+      },
+      {
+        "code": "T4.4",
+        "label": "零容忍错误",
+        "count": 0
+      }
+    ],
+    "report": "runs/m2/t4-update-1/验收结果.md"
+  },
+  "live_smoke": {
+    "batch": "live-batch-10",
+    "model": "DeepSeek API · deepseek-chat",
+    "items": [
+      {
+        "id": "Q01-1",
+        "label": "五项通过",
+        "passed": 5,
+        "judged": 5
+      },
+      {
+        "id": "Q01-2",
+        "label": "五项通过",
+        "passed": 5,
+        "judged": 5
+      },
+      {
+        "id": "Q01-3",
+        "label": "五项通过",
+        "passed": 5,
+        "judged": 5
+      },
+      {
+        "id": "Q02-1",
+        "label": "五项通过",
+        "passed": 5,
+        "judged": 5
+      },
+      {
+        "id": "Q02-2",
+        "label": "五项通过",
+        "passed": 5,
+        "judged": 5
+      },
+      {
+        "id": "Q02-3",
+        "label": "五项通过",
+        "passed": 5,
+        "judged": 5
+      },
+      {
+        "id": "Q03-1",
+        "label": "五项通过",
+        "passed": 5,
+        "judged": 5
+      },
+      {
+        "id": "Q04-1",
+        "label": "五项通过",
+        "passed": 5,
+        "judged": 5
+      },
+      {
+        "id": "Q05-1",
+        "label": "五项通过",
+        "passed": 5,
+        "judged": 5
+      },
+      {
+        "id": "Q06-1",
+        "label": "正确澄清",
+        "passed": 5,
+        "judged": 5
+      },
+      {
+        "id": "Q07-1",
+        "label": "五项通过",
+        "passed": 5,
+        "judged": 5
+      },
+      {
+        "id": "Q08-1",
+        "label": "五项通过",
+        "passed": 5,
+        "judged": 5
+      }
+    ],
+    "report": "runs/m3/live-batch-10/验收结果.md",
+    "note": "实时十二份独立批次，使用 index-fix-1 新索引与 prompt-fix-3 实时 card 补充规则（最终 5 条）；C1–C5 12/12；开发人非盲评，不与 gate-v2 合并。"
+  },
+  "note": "质量数为开发集 gate-v2 与 t4-update-1 的已评分结果；回放模式直接使用该批卡片。实时 DeepSeek 已在 live-batch-10 用 index-fix-1 与 prompt-fix-3 跑完十二份，C1–C5 12/12；该批为开发人非盲评的独立实时批次，换模型或改提示后须另批重跑，不能直接沿用。",
+  "updated_at": "2026-12-17"
+}
